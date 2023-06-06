@@ -6,8 +6,6 @@ The InterestExtensions project is a .NET library that provides a collection of u
 
 - Simple Interest Calculation: Easily calculate simple interest based on principal amount, interest rate, and time period.
 - Compound Interest Calculation: Perform compound interest calculations, taking into account compounding periods, interest rates, and time intervals.
-- Interest Conversion: Convert interest rates between different compounding frequencies, such as annual to monthly or quarterly to semi-annual.
-- Interest Validation: Validate interest rates and time periods to ensure they meet the required criteria.
 - Flexible Integration: The InterestExtensions library can be seamlessly integrated into new or existing .NET projects, providing a consistent and intuitive API for interest calculations.
 
 ## Benefits
