@@ -1,5 +1,3 @@
-# Overview
-
 The InterestExtensions project is a .NET library that provides a collection of useful extension methods for working with interest calculations. It aims to simplify common interest calculations and provide developers with a convenient way to integrate interest-related functionality into their .NET applications.
 
 ## Features
